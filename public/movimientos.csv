@@ -1,4 +1,22 @@
 Fecha valor,Fecha de operación,Importe,Moneda,Concepto,Entidad,Nombre de producto,Tipo de producto,Tipo de movimiento,Categoría,Nota
+1/12/26,1/12/26,"0,01",EUR,Intereses a su favor,Ing Direct,Cuenta NARANJA,Cuenta,Ingreso,Rendimientos,
+1/12/26,1/12/26,"700,00",EUR,Transferencia recibida,Ing Direct,Cuenta NÓMINA,Cuenta,No computable,Traspasos y transferencias,
+1/12/26,1/12/26,"-300,00",EUR,Transferencia emitida,Ing Direct,Cuenta NÓMINA,Cuenta,No computable,Inversiones,
+1/12/26,1/12/26,"-500,00",EUR,Op.net,Kutxabank,Cuenta corriente,Cuenta,No computable,Traspasos y transferencias,
+1/12/26,1/12/26,"-51,62",EUR,Recibo financ.carrefour,Kutxabank,Cuenta corriente,Cuenta,No computable,Tarjeta crédito,
+1/12/26,1/12/26,"-30,00",EUR,Traspaso a 912188677,Kutxabank,Cuenta corriente,Cuenta,No computable,Traspasos y transferencias,
+1/12/26,1/12/26,"-124,00",EUR,Op.net orden permanente,Kutxabank,Cuenta corriente,Cuenta,No computable,Traspasos y transferencias,
+1/12/26,1/12/26,"-20,00",EUR,Op.net zorrococina nata,Kutxabank,Cuenta corriente,Cuenta,Gasto,Pensión familiar,
+1/12/26,1/12/26,"-20,00",EUR,Op.net zorrococina luly,Kutxabank,Cuenta corriente,Cuenta,Gasto,Pensión familiar,
+1/12/26,1/12/26,"-20,00",EUR,Op.net zorrococina sofi,Kutxabank,Cuenta corriente,Cuenta,Gasto,Pensión familiar,
+1/12/26,1/12/26,"500,00",EUR,Op.net,Kutxabank,Cuenta OK Plus - Nomina Claudia,Cuenta,No computable,Traspasos y transferencias,
+1/12/26,1/12/26,"-12,35",EUR,Tarj.crdto 6044770042770100,Kutxabank,Cuenta OK Plus - Nomina Claudia,Cuenta,No computable,Tarjeta crédito,
+1/12/26,1/12/26,"-559,59",EUR,Tarj.crdto 5106,Kutxabank,Cuenta OK Plus - Nomina Claudia,Cuenta,No computable,Tarjeta crédito,
+1/12/26,1/12/26,"30,00",EUR,Cuota,Kutxabank,Cuenta corriente,Cuenta,No computable,Traspasos y transferencias,
+1/12/26,1/12/26,"-1.516,47",EUR,Credit card repayment,Revolut,,Cuenta,No computable,Tarjeta crédito,
+1/12/26,1/12/26,"1.516,47",EUR,Credit card repayment,Revolut,,Cuenta,No computable,Tarjeta crédito,
+1/12/26,30/11/26,"-29,99",EUR,Paypal *itunesappst apple,Revolut,,Cuenta,Gasto,Servicios y productos online,Canal rcn
+1/12/26,30/11/26,"-13,66",EUR,Www.amazon,Revolut,,Cuenta,Gasto,Electrónica,
 30/11/26,30/11/26,"900,00",EUR,Payment from javier hernando plazas becerra,Revolut,,Cuenta,No computable,Traspasos y transferencias,Tarjeta de credito
 30/11/26,30/11/26,"600,00",EUR,Apple pay top-up by *5713,Revolut,,Cuenta,No computable,Tarjeta crédito,
 30/11/26,30/11/26,"-9,99",EUR,Premium repricing 1 plan fee,Revolut,,Cuenta,Gasto,Servicios y productos online,Rdvolut premium
@@ -355,7 +373,7 @@ Fecha valor,Fecha de operación,Importe,Moneda,Concepto,Entidad,Nombre de produc
 30/9/26,30/9/26,"700,00",EUR,Transferencia recibida,Ing Direct,Cuenta NÓMINA,Cuenta,No computable,Traspasos y transferencias,
 30/9/26,30/9/26,"-124,00",EUR,Transferencia bizum emitida,Ing Direct,Cuenta NÓMINA,Cuenta,Gasto,Estudios,Universidad luly
 30/9/26,30/9/26,"-94,75",EUR,Recibo financ.carrefour,Kutxabank,Cuenta corriente,Cuenta,No computable,Tarjeta crédito,
-30/9/26,30/9/26,"1.220,00",EUR,Payment from javier hernando plazas becerra,Revolut,,Cuenta,Ingreso,Transferencias,Pago tarjeta de credito tr
+30/9/26,30/9/26,"1.220,00",EUR,Payment from javier hernando plazas becerra,Revolut,,Cuenta,No computable,Traspasos y transferencias,Pago tarjeta de credito tr
 30/9/26,29/9/26,"-20,19",EUR,Mercadona av.union europe,Revolut,,Cuenta,Gasto,Supermercado,
 30/9/26,,"-3,62",EUR,Compra en fab.nacion. de moneda y t,Kutxabank,Tarjeta de crédito,Tarjeta de crédito,Gasto,Servicios y productos online,Certificado elecronico claudia
 29/9/26,,"-30,00",EUR,Compra en plenergy us24 meco i,Kutxabank,Tarjeta de crédito,Tarjeta de crédito,Gasto,Gasolina,
@@ -532,7 +550,7 @@ Fecha valor,Fecha de operación,Importe,Moneda,Concepto,Entidad,Nombre de produc
 31/8/26,,"-4,50",EUR,"Mercadona av.union eur meco, naves ies compra",Carrefour Pass,Carrefour,Tarjeta de crédito,Gasto,Supermercado,
 31/8/26,,"-40,00",EUR,Plenergy us24 meco i meco es compra,Carrefour Pass,Carrefour,Tarjeta de crédito,Gasto,Gasolina,
 31/8/26,,"-19,99",EUR,Azuqueca de henares azuqueca de hes compra,Carrefour Pass,Carrefour,Tarjeta de crédito,Gasto,Belleza,
-31/8/26,31/8/26,"3.606,40",EUR,Payment from javier hernando plazas becerra,Revolut,,Cuenta,Ingreso,Transferencias,
+31/8/26,31/8/26,"3.606,40",EUR,Payment from javier hernando plazas becerra,Revolut,,Cuenta,No computable,Traspasos y transferencias,Pago tarjeta
 31/8/26,30/8/26,"-24,72",EUR,Carref alcala,Revolut,,Cuenta,Gasto,Supermercado,
 31/8/26,30/8/26,"-7,00",EUR,Mym cafe alcala,Revolut,,Cuenta,Gasto,Restaurante,
 31/8/26,30/8/26,"-65,00",EUR,Santissimo,Revolut,,Cuenta,Gasto,Restaurante,
@@ -736,7 +754,7 @@ Fecha valor,Fecha de operación,Importe,Moneda,Concepto,Entidad,Nombre de produc
 31/7/26,31/7/26,"-82,20",EUR,Recibo financ.carrefour,Kutxabank,Cuenta corriente,Cuenta,No computable,Tarjeta crédito,
 31/7/26,,"-28,95",EUR,Compra en mercadona av.union europe,Kutxabank,Tarjeta de crédito,Tarjeta de crédito,Gasto,Supermercado,
 31/7/26,,"-1,75",EUR,Atpseitt m-50n->meco,Kutxabank,Tarjeta de crédito,Tarjeta de crédito,Gasto,Parking y peaje,
-31/7/26,31/7/26,"1.564,66",EUR,Payment from javier hernando plazas becerra,Revolut,,Cuenta,Ingreso,Transferencias,
+31/7/26,31/7/26,"1.564,66",EUR,Payment from javier hernando plazas becerra,Revolut,,Cuenta,No computable,Traspasos y transferencias,Pago tarjeta
 31/7/26,30/7/26,"-50,00",EUR,Amazon.es,Revolut,,Cuenta,Gasto,Otras compras,
 30/7/26,30/7/26,"-8,00",EUR,Recibo digi spain teleco,Kutxabank,Cuenta corriente,Cuenta,Gasto,Móvil,
 30/7/26,30/7/26,"1.438,03",EUR,Nomina comunidad de madrid,Kutxabank,Cuenta OK Plus - Nomina Claudia,Cuenta,Ingreso,Nómina,
@@ -922,7 +940,7 @@ Fecha valor,Fecha de operación,Importe,Moneda,Concepto,Entidad,Nombre de produc
 30/6/26,30/6/26,"700,00",EUR,Transferencia recibida,Ing Direct,Cuenta NÓMINA,Cuenta,No computable,Traspasos y transferencias,
 30/6/26,30/6/26,"-2,50",EUR,Transferencia bizum emitida,Ing Direct,Cuenta NÓMINA,Cuenta,Gasto,Pensión familiar,
 30/6/26,,"-0,94",EUR,Compra en l0ka84 hospital ppe astur,Kutxabank,Tarjeta de crédito,Tarjeta de crédito,Gasto,Restaurante,
-30/6/26,30/6/26,"2.851,00",EUR,Payment from javier hernando plazas becerra,Revolut,,Cuenta,Ingreso,Transferencias,
+30/6/26,30/6/26,"2.851,00",EUR,Payment from javier hernando plazas becerra,Revolut,,Cuenta,No computable,Traspasos y transferencias,Pago tarjeta
 29/6/26,29/6/26,"-8,00",EUR,Recibo digi spain teleco,Kutxabank,Cuenta corriente,Cuenta,Gasto,Móvil,
 29/6/26,29/6/26,"-700,00",EUR,Op.net orden permanente,Kutxabank,Cuenta corriente,Cuenta,No computable,Traspasos y transferencias,
 29/6/26,29/6/26,"-39,00",EUR,Recibo digi spain teleco,Kutxabank,Cuenta OK Plus - Nomina Claudia,Cuenta,Gasto,Internet,
@@ -1131,7 +1149,7 @@ Fecha valor,Fecha de operación,Importe,Moneda,Concepto,Entidad,Nombre de produc
 31/5/26,31/5/26,"-15,00",EUR,Envio bizum regalo,Kutxabank,Cuenta OK Plus - Nomina Claudia,Cuenta,Gasto,Regalos,
 31/5/26,31/5/26,"-27,00",EUR,Envio bizum regalo,Kutxabank,Cuenta OK Plus - Nomina Claudia,Cuenta,Gasto,Regalos,
 31/5/26,31/5/26,"-9,00",EUR,Envio bizum uni,Kutxabank,Cuenta OK Plus - Nomina Claudia,Cuenta,Gasto,Estudios,
-31/5/26,31/5/26,"1.342,83",EUR,Payment from javier hernando plazas becerra,Revolut,,Cuenta,Ingreso,Transferencias,
+31/5/26,31/5/26,"1.342,83",EUR,Payment from javier hernando plazas becerra,Revolut,,Cuenta,No computable,Traspasos y transferencias,Pago tarjeta
 31/5/26,30/5/26,"-3,10",EUR,Alimentacion food shopp,Revolut,,Cuenta,Gasto,Supermercado,
 31/5/26,30/5/26,"-19,12",EUR,Mercadona av.union europe,Revolut,,Cuenta,Gasto,Supermercado,
 30/5/26,30/5/26,"700,00",EUR,Transferencia recibida,Ing Direct,Cuenta NÓMINA,Cuenta,No computable,Traspasos y transferencias,
@@ -1208,7 +1226,7 @@ Fecha valor,Fecha de operación,Importe,Moneda,Concepto,Entidad,Nombre de produc
 19/5/26,16/5/26,"-33,54",EUR,Www.amazon,Revolut,,Cuenta,Gasto,Otras compras,
 18/5/26,,"-190,00",EUR,Disposicion de efectivo en ventanillo re,Kutxabank,Tarjeta de crédito,Tarjeta de crédito,Gasto,Hogar,
 18/5/26,,"-83,03",EUR,Disposicion de efectivo en ventanillo re,Kutxabank,Tarjeta de crédito,Tarjeta de crédito,Gasto,Gasolina,
-18/5/26,18/5/26,"-190,00",EUR,Bizum payment to: margarita j.c.,Revolut,,Cuenta,Ingreso,Transferencias,
+18/5/26,18/5/26,"-190,00",EUR,Bizum payment to: margarita j.c.,Revolut,,Cuenta,Gasto,Hogar,Mueble margui
 18/5/26,18/5/26,"190,00",EUR,Apple pay top-up by *5713,Revolut,,Cuenta,Gasto,Restaurante,
 18/5/26,18/5/26,"-83,03",EUR,To javier hernando plazas becerra,Revolut,,Cuenta,Gasto,Restaurante,
 18/5/26,18/5/26,"83,03",EUR,Apple pay top-up by *5713,Revolut,,Cuenta,Gasto,Servicios y productos online,
@@ -1370,9 +1388,9 @@ Fecha valor,Fecha de operación,Importe,Moneda,Concepto,Entidad,Nombre de produc
 29/4/26,,"-4,51",EUR,Fcia belvalle meco es compra,Carrefour Pass,Carrefour,Tarjeta de crédito,Gasto,Farmacia,
 29/4/26,,"-5,42",EUR,Compra en l0ka84 hospital ppe astur,Kutxabank,Tarjeta de crédito,Tarjeta de crédito,Gasto,Restaurante,
 29/4/26,29/4/26,"-1.520,78",EUR,To instant access savings,Revolut,,Cuenta,Gasto,Otras compras,
-29/4/26,29/4/26,"1.520,78",EUR,Payment from javier hernando plazas becerra,Revolut,,Cuenta,Ingreso,Transferencias,
+29/4/26,29/4/26,"1.520,78",EUR,Payment from javier hernando plazas becerra,Revolut,,Cuenta,No computable,Traspasos y transferencias,Pago muro
 29/4/26,28/4/26,"-16,82",EUR,Mercadona av.union europe,Revolut,,Cuenta,Gasto,Supermercado,
-28/4/26,28/4/26,"153,00",EUR,Transferencia bizum recibida,Ing Direct,Cuenta NÓMINA,Cuenta,Ingreso,Transferencias,
+28/4/26,28/4/26,"153,00",EUR,Transferencia bizum recibida,Ing Direct,Cuenta NÓMINA,Cuenta,Ingreso,Transferencias,Muro jesus
 28/4/26,27/4/26,"-11,99",EUR,Paypal *spotify*p41d7227b,Revolut,,Cuenta,Gasto,Servicios y productos online,
 28/4/26,26/4/26,"-66,49",EUR,Www.amazon,Revolut,,Cuenta,Gasto,Otras compras,
 27/4/26,27/4/26,"-10,00",EUR,Transferencia bizum emitida,Ing Direct,Cuenta NÓMINA,Cuenta,Gasto,Pensión familiar,
@@ -1490,7 +1508,7 @@ Fecha valor,Fecha de operación,Importe,Moneda,Concepto,Entidad,Nombre de produc
 8/4/26,8/4/26,"-93,00",EUR,To instant access savings,Revolut,,Cuenta,Gasto,Otras compras,
 8/4/26,8/4/26,"93,00",EUR,Apple pay top-up by *5713,Revolut,,Cuenta,Gasto,Restaurante,
 8/4/26,8/4/26,"-350,00",EUR,To instant access savings,Revolut,,Cuenta,Gasto,Otras compras,
-8/4/26,8/4/26,"350,00",EUR,Payment from javier hernando plazas becerra,Revolut,,Cuenta,Ingreso,Transferencias,
+8/4/26,8/4/26,"350,00",EUR,Payment from javier hernando plazas becerra,Revolut,,Cuenta,No computable,Traspasos y transferencias,Desde ing inversiones
 8/4/26,7/4/26,"-90,00",EUR,Sacosa,Revolut,,Cuenta,Gasto,Ropa,
 8/4/26,7/4/26,"-35,00",EUR,Sacosa,Revolut,,Cuenta,Gasto,Ropa,
 8/4/26,7/4/26,"-430,12",EUR,Sacosa,Revolut,,Cuenta,Gasto,Agua,
@@ -1498,8 +1516,8 @@ Fecha valor,Fecha de operación,Importe,Moneda,Concepto,Entidad,Nombre de produc
 7/4/26,,"-10,05",EUR,Compra en fcia belvalle,Kutxabank,Tarjeta de crédito,Tarjeta de crédito,Gasto,Farmacia,
 7/4/26,7/4/26,"-58,81",EUR,Recibo securitas direct,Kutxabank,Cuenta corriente,Cuenta,Gasto,Alarmas y seguridad,
 7/4/26,7/4/26,"-419,78",EUR,"Recibo volkswagen bank,",Kutxabank,Cuenta corriente,Cuenta,Gasto,Compra vehículo,
-7/4/26,7/4/26,"59,00",EUR,Traspaso bizum recibido,Ing Direct,Cuenta NÓMINA,Cuenta,Ingreso,Transferencias,
-7/4/26,7/4/26,"286,74",EUR,Transferencia bizum recibida,Ing Direct,Cuenta NÓMINA,Cuenta,Ingreso,Transferencias,
+7/4/26,7/4/26,"59,00",EUR,Traspaso bizum recibido,Ing Direct,Cuenta NÓMINA,Cuenta,Ingreso,Transferencias,Vierteaguas 1m
+7/4/26,7/4/26,"286,74",EUR,Transferencia bizum recibida,Ing Direct,Cuenta NÓMINA,Cuenta,Ingreso,Transferencias,Vierteaguas 1n
 6/4/26,6/4/26,"-30,00",EUR,Traspaso a 912188683,Kutxabank,Cuenta OK Plus - Nomina Claudia,Cuenta,No computable,Traspasos y transferencias,
 6/4/26,4/4/26,"-895,77",EUR,Cuota ptmo 853127317-6,Kutxabank,Cuenta OK Plus - Nomina Claudia,Cuenta,Gasto,Hipoteca,
 6/4/26,6/4/26,"30,00",EUR,Cuota,Kutxabank,Cuenta corriente,Cuenta,No computable,Traspasos y transferencias,
@@ -1518,7 +1536,7 @@ Fecha valor,Fecha de operación,Importe,Moneda,Concepto,Entidad,Nombre de produc
 4/4/26,,"-9,95",EUR,Compra en zara alcala cc.alc.magna,Kutxabank,Tarjeta de crédito,Tarjeta de crédito,Gasto,Ropa,
 4/4/26,,"-28,98",EUR,Compra en deichmann alcala de henar,Kutxabank,Tarjeta de crédito,Tarjeta de crédito,Gasto,Ropa,
 4/4/26,4/4/26,"-1.000,00",EUR,To instant access savings,Revolut,,Cuenta,Gasto,Otras compras,
-4/4/26,4/4/26,"1.000,00",EUR,Payment from javier hernando plazas becerra,Revolut,,Cuenta,Ingreso,Transferencias,
+4/4/26,4/4/26,"1.000,00",EUR,Payment from javier hernando plazas becerra,Revolut,,Cuenta,No computable,Traspasos y transferencias,Pago muro
 4/4/26,3/4/26,"-16,85",EUR,Carref alcala,Revolut,,Cuenta,Gasto,Supermercado,
 4/4/26,3/4/26,"-14,00",EUR,Mym cafe alcala,Revolut,,Cuenta,Gasto,Restaurante,
 3/4/26,3/4/26,"-352,28",EUR,Cargo cuota de préstamo,Ing Direct,Cuenta NÓMINA,Cuenta,Gasto,Préstamos,
@@ -1570,7 +1588,7 @@ Fecha valor,Fecha de operación,Importe,Moneda,Concepto,Entidad,Nombre de produc
 31/3/26,31/3/26,"-22,70",EUR,Recibo financ.carrefour,Kutxabank,Cuenta corriente,Cuenta,No computable,Tarjeta crédito,
 31/3/26,31/3/26,"700,00",EUR,Transferencia recibida,Ing Direct,Cuenta NÓMINA,Cuenta,No computable,Traspasos y transferencias,
 31/3/26,,"-13,20",EUR,Compra en homa henares,Kutxabank,Tarjeta de crédito,Tarjeta de crédito,Gasto,Hogar,
-31/3/26,31/3/26,"833,00",EUR,Payment from virginia fernandez lopez,Revolut,,Cuenta,Ingreso,Transferencias,
+31/3/26,31/3/26,"833,00",EUR,Payment from virginia fernandez lopez,Revolut,,Cuenta,Ingreso,Transferencias,Pago muro
 30/3/26,30/3/26,"-8,00",EUR,Recibo digi spain teleco,Kutxabank,Cuenta corriente,Cuenta,Gasto,Móvil,
 30/3/26,30/3/26,"-39,00",EUR,Recibo digi spain teleco,Kutxabank,Cuenta OK Plus - Nomina Claudia,Cuenta,Gasto,Internet,
 30/3/26,30/3/26,"1.332,03",EUR,Nomina comunidad de madrid,Kutxabank,Cuenta OK Plus - Nomina Claudia,Cuenta,Ingreso,Nómina,
@@ -1601,7 +1619,7 @@ Fecha valor,Fecha de operación,Importe,Moneda,Concepto,Entidad,Nombre de produc
 25/3/26,24/3/26,"-148,26",EUR,Xoom,Revolut,,Cuenta,Gasto,Electrónica,
 24/3/26,24/3/26,"-283,04",EUR,Recibo mutua madrileña a,Kutxabank,Cuenta corriente,Cuenta,Gasto,Seguro auto,
 24/3/26,24/3/26,"4.257,47",EUR,Nomina audatex datos espana s.a.,Kutxabank,Cuenta corriente,Cuenta,Ingreso,Nómina,
-24/3/26,24/3/26,"1.500,00",EUR,Transf. javier hernando plazas be,Kutxabank,Cuenta corriente,Cuenta,Ingreso,Transferencias,
+24/3/26,24/3/26,"1.500,00",EUR,Transf. javier hernando plazas be,Kutxabank,Cuenta corriente,Cuenta,No computable,Traspasos y transferencias,Pago muro dese trade republic
 24/3/26,24/3/26,"100,00",EUR,Transferencia recibida,Ing Direct,Cuenta NÓMINA,Cuenta,Ingreso,Devolución impuestos,
 24/3/26,24/3/26,"0,00",EUR,Xoom,Revolut,,Cuenta,Gasto,Electrónica,
 23/3/26,,"-6,00",EUR,Compra en azuqueca de henares,Kutxabank,Tarjeta de crédito,Tarjeta de crédito,Gasto,Restaurante,
